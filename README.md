@@ -176,8 +176,8 @@ Ask Antigravity:
 
 ```bash
 gcloud auth application-default login
-gcloud services enable run.googleapis.com --project="YOUR_GCP_PROJECT_ID"
-export TF_VAR_project_id="YOUR_GCP_PROJECT_ID"
+gcloud services enable run.googleapis.com --project="gdp-event-spkb5w"
+export TF_VAR_project_id="gdp-event-spkb5w"
 ```
 
 *(If you don't have a live GCP project, the agent still runs the full `terraform plan` -> `check_cost.py` -> `check_policy.py` verification gate and stops before `apply` since no live credentials are configured.)*
