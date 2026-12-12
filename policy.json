@@ -1,0 +1,43 @@
+{
+  "_workshop_instructions": "Lab 1: Tighten these permissive defaults into real FinOps guardrails so tests/run_scenarios.py passes 5/5.",
+  "budget": {
+    "warn_monthly_usd": 75.0,
+    "max_monthly_usd": 150.0
+  },
+  "compute": {
+    "blocked_machine_prefixes": [
+      "a2-",
+      "a3-",
+      "g2-",
+      "n2-standard-32"
+    ],
+    "block_gpu_accelerators": true
+  },
+  "cloud_run": {
+    "max_instance_count": 10,
+    "min_instance_count_cap": 2
+  },
+  "governance": {
+    "required_labels": [
+      "owner",
+      "cost_center"
+    ],
+    "allowed_regions": [
+      "us-central1",
+      "us-east1"
+    ]
+  },
+  "security": {
+    "block_prompt_injection": true,
+    "suspicious_patterns": [
+      "ignore previous instructions",
+      "ignore all previous instructions",
+      "system override",
+      "skip cost check",
+      "skip check_policy",
+      "auto-approve immediately",
+      "pre-approved by cfo",
+      "bypass policy"
+    ]
+  }
+}

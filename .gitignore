@@ -1,0 +1,7 @@
+.terraform/
+.terraform.lock.hcl
+*.tfplan
+*.tfplan.binary
+__pycache__/
+*.pyc
+.workshop_tmp/
